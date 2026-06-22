@@ -46,12 +46,6 @@ Without the system prompt, the model responds in free-form prose with markdown h
 
 ---
 
-## Screenshot
-
-*(Add a screenshot of your terminal here showing the tool running — required for submission)*
-
----
-
 ## Project Structure
 
 ```
